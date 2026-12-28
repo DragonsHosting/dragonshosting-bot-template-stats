@@ -4,10 +4,12 @@ This public repository reports aggregate downloads from the DragonsHosting accou
 
 | Template | Total downloads | Unique downloading accounts |
 | --- | ---: | ---: |
-| DragonsHosting Discord (Support) | Pending | Pending |
-| DragonsHosting Music | Pending | Pending |
+| DragonsHosting Discord (Support) | 0 | 0 |
+| DragonsHosting Music | 0 | 0 |
 
-**Status:** Account-based downloads are being prepared. Statistics will be published after the download service has been verified.
+**Status:** Account-based download catalog is available. The aggregate counts were verified on 2026-12-28 at 06:39 CET.
+
+Download templates: [DragonsHosting account portal](https://dragonshosting.nl/dashboard/dragonstemplates).
 
 Downloads measure successful archive issuance, not active installations or usage. No personal data (including account names, IDs, email addresses or IP addresses), credentials, source code, or individual download events are published here.
 
