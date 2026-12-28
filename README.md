@@ -7,7 +7,7 @@ This public repository reports aggregate downloads from the DragonsHosting accou
 | DragonsHosting Discord (Support) | 1 | 1 |
 | DragonsHosting Music | 1 | 1 |
 
-**Status:** Account-based download catalog is available. The aggregate counts were verified on 2026-12-28 at 06:49 CET.
+**Status:** Account-based download catalog is available. The aggregate counts were verified on 2026-12-28 at 06:58 CET.
 
 [Live download dashboard](https://dragonshosting.github.io/dragonshosting-bot-template-stats/) · [Download templates](https://dragonshosting.nl/dashboard/dragonstemplates).
 
