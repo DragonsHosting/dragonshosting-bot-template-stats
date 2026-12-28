@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-28T05:49:00Z",
+  "templates": [
+    {
+      "template_id": "dragonshosting-discord-bot-template",
+      "total_downloads": 1,
+      "unique_accounts": 1
+    },
+    {
+      "template_id": "dragonshosting-music-bot-template",
+      "total_downloads": 1,
+      "unique_accounts": 1
+    }
+  ]
+}
